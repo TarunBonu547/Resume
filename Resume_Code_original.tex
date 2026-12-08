@@ -226,7 +226,7 @@
 \section{\textbf{Professional Summary}}
 
 \small{
-CS undergraduate (CGPA 8.95/10) building ML pipelines (PCA, K-Means, BIRCH) and full-stack apps (React, Node.js, Socket.IO). 180+ LeetCode problems solved; 3rd place in a college hackathon. Targeting backend and ML engineering internships.
+CS undergraduate (CGPA 8.95/10) with hands-on experience building real-time full-stack web apps and machine learning pipelines. Solved 180+ LeetCode problems and placed 3rd in a college hackathon. Seeking a software internship to apply my skills, learn from experienced teams, and contribute to real products.
 }
 
 \vspace{1mm}
@@ -275,21 +275,7 @@ CS undergraduate (CGPA 8.95/10) building ML pipelines (PCA, K-Means, BIRCH) and 
 
 \resumeSubHeadingListStart
 
-% ---------- PROJECT 1: Customer AI ----------
-\resumeProject
-  {Customer AI -- Real-Time Customer Segmentation \& Business Intelligence System}
-  {Python, Streamlit, Pandas, NumPy, Scikit-learn, PCA, K-Means, BIRCH}
-  {2026}
-  {\href{https://github.com/TarunBonu547/Customer_AI}{GitHub} $|$
-   \href{https://customer-ai-tarun.streamlit.app/}{Live Demo}}
-
-\resumeItemListStart
-  \item {Built an end-to-end ML pipeline (log transform, StandardScaler, PCA, K-Means) on the UCI Wholesale Customers dataset, retaining 92.07\% of variance with three principal components.}
-  \item {Benchmarked K-Means against BIRCH using silhouette, Davies-Bouldin, and Calinski-Harabasz metrics; K-Means scored 0.288 silhouette vs.\ 0.194 for BIRCH.}
-  \item {Shipped a 5-page Streamlit dashboard with real-time segmentation, what-if simulation, business CSV classification, and PDF reports, backed by a 20-test Pytest suite.}
-\resumeItemListEnd
-
-% ---------- PROJECT 2: SyncSound ----------
+% ---------- PROJECT 1: SyncSound ----------
 \resumeProject
   {SyncSound -- Real-Time Synchronized Music Listening \& Video Calling Platform}
   {React 19, TypeScript, Node.js, Express, Socket.IO, WebRTC, Agora}
@@ -297,20 +283,25 @@ CS undergraduate (CGPA 8.95/10) building ML pipelines (PCA, K-Means, BIRCH) and 
   {\href{https://github.com/TarunBonu547/SyncSound}{GitHub}}
 
 \resumeItemListStart
-  \item {Architected a server-authoritative playback model in Node.js/Socket.IO where one room timeline drives synchronized play, pause, seek, and track changes, with revision handling and drift correction for late joiners and reconnecting clients.}
-  \item {Integrated Agora WebRTC for private two-party video calls alongside shared YouTube playback, live chat with history replay, a shared queue, and rate-limited emoji reactions.}
+  \item {Designed a server-authoritative playback model in Node.js/Socket.IO where one room timeline drives synchronized play, pause, seek, and track changes for every listener.}
+  \item {Implemented drift correction (checked every second, resync when drift exceeds about 1.2 s) and late-joiner snapshots so reconnecting clients rejoin the room timeline.}
+  \item {Integrated Agora WebRTC for private two-party video calls alongside shared YouTube playback, with server-issued Agora tokens and STUN/TURN-ready ICE configuration.}
+  \item {Built room features including live chat with replies and history replay, a reorderable shared queue with YouTube search, rate-limited emoji reactions, and a collaborative drawing canvas.}
+  \item {Wrote separate test scripts for room, chat, queue, search, reactions, and ICE config logic.}
 \resumeItemListEnd
 
-% ---------- PROJECT 3: Varnam Bangles ----------
+% ---------- PROJECT 2: Customer AI ----------
 \resumeProject
-  {Varnam Bangles -- Luxury Jewellery Storefront with GitHub-Backed Admin}
-  {Node.js, Express, EJS, GitHub Contents API, bcrypt, Helmet}
+  {Customer AI -- Customer Segmentation \& Business Intelligence System}
+  {Python, Streamlit, Pandas, NumPy, Scikit-learn, PCA, K-Means, BIRCH}
   {2026}
-  {\href{https://github.com/TarunBonu547/varnam-bangles}{GitHub}}
+  {\href{https://github.com/TarunBonu547/Customer_AI}{GitHub} $|$
+   \href{https://customer-ai-tarun.streamlit.app/}{Live Demo}}
 
 \resumeItemListStart
-  \item {Built a full-stack storefront (Express/EJS) with a session-authenticated admin panel for product, category, and image CRUD, persisting JSON and images directly to a GitHub repository via the Contents API with SHA-based conflict retry.}
-  \item {Hardened with CSRF protection, rate limiting, Helmet CSP, bcrypt auth, and server-side MIME/size validation.}
+  \item {Built an end-to-end ML pipeline (log transform, StandardScaler, PCA, K-Means) on the UCI Wholesale Customers dataset, retaining 92.07\% of variance with three principal components.}
+  \item {Benchmarked K-Means against BIRCH on silhouette, Davies-Bouldin, and Calinski-Harabasz scores; K-Means led with 0.288 silhouette vs.\ 0.194 for BIRCH.}
+  \item {Shipped a 5-page Streamlit dashboard with segmentation of new inputs, what-if simulation, business CSV classification, and PDF reports, covered by a 20-test Pytest suite.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -332,10 +323,10 @@ CS undergraduate (CGPA 8.95/10) building ML pipelines (PCA, K-Means, BIRCH) and 
 
     \small{\item{
 
-    \textbf{Languages:} Java, Python, C, JavaScript, SQL \\
+    \textbf{Languages:} Python, Java, JavaScript, TypeScript, C, SQL \\
 \textbf{Core CS:} DSA, OOP, DBMS, OS, Computer Networks \\
-\textbf{Frameworks \& Data:} React, Node.js, Express, Streamlit, Pandas, NumPy, Scikit-learn, PCA, K-Means, BIRCH \\
-\textbf{Tools \& Databases:} PostgreSQL, Git, GitHub, Postman, Swagger, Plotly, Socket.IO
+\textbf{Frameworks \& Data:} React, Node.js, Express, Socket.IO, WebRTC, Streamlit, Pandas, NumPy, Scikit-learn, Plotly \\
+\textbf{Tools \& Databases:} PostgreSQL, Git, GitHub
 }}
 
 \end{itemize}
